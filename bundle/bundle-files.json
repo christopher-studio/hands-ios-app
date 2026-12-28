@@ -1,0 +1,198 @@
+[
+ {
+  "path": "signs/index.html",
+  "bytes": 2090731
+ },
+ {
+  "path": "signs/relay.html",
+  "bytes": 57347
+ },
+ {
+  "path": "signs/signs-dual.js",
+  "bytes": 9972
+ },
+ {
+  "path": "signs/elements-addon.js",
+  "bytes": 19575
+ },
+ {
+  "path": "signs/elements-addon.css",
+  "bytes": 2473
+ },
+ {
+  "path": "signs/gesture-media.js",
+  "bytes": 1565
+ },
+ {
+  "path": "signs/hands-works.js",
+  "bytes": 6224
+ },
+ {
+  "path": "signs/hands-works-data.js",
+  "bytes": 1402
+ },
+ {
+  "path": "signs/signs-i18n-de.js",
+  "bytes": 50560
+ },
+ {
+  "path": "signs/signs-i18n-es.js",
+  "bytes": 49898
+ },
+ {
+  "path": "signs/signs-i18n-fr.js",
+  "bytes": 51240
+ },
+ {
+  "path": "signs/signs-i18n-it.js",
+  "bytes": 49132
+ },
+ {
+  "path": "signs/signs-i18n-ko.js",
+  "bytes": 49733
+ },
+ {
+  "path": "signs/signs-i18n-pt.js",
+  "bytes": 49352
+ },
+ {
+  "path": "signs/signs-i18n-zh.js",
+  "bytes": 41404
+ },
+ {
+  "path": "signs/signs-i18n-zht.js",
+  "bytes": 41540
+ },
+ {
+  "path": "signs/icon-192.png",
+  "bytes": 63374
+ },
+ {
+  "path": "signs/icon-512.png",
+  "bytes": 427217
+ },
+ {
+  "path": "signs/apple-touch-icon.png",
+  "bytes": 56076
+ },
+ {
+  "path": "shared/fullscreen-guard.js",
+  "bytes": 8663
+ },
+ {
+  "path": "shared/poster-viewer.js",
+  "bytes": 16384
+ },
+ {
+  "path": "signs/gimg/beckoning-anim.webp",
+  "bytes": 737234
+ },
+ {
+  "path": "signs/gimg/beckoning.webp",
+  "bytes": 149162
+ },
+ {
+  "path": "signs/gimg/cheek-kiss-anim.webp",
+  "bytes": 968724
+ },
+ {
+  "path": "signs/gimg/cheek-kiss.webp",
+  "bytes": 237688
+ },
+ {
+  "path": "signs/gimg/fig-sign-anim.webp",
+  "bytes": 1203992
+ },
+ {
+  "path": "signs/gimg/fig-sign.webp",
+  "bytes": 161350
+ },
+ {
+  "path": "signs/gimg/finger-counting-anim.webp",
+  "bytes": 1232886
+ },
+ {
+  "path": "signs/gimg/finger-counting.webp",
+  "bytes": 167182
+ },
+ {
+  "path": "signs/gimg/head-wobble-anim.webp",
+  "bytes": 837878
+ },
+ {
+  "path": "signs/gimg/head-wobble.webp",
+  "bytes": 171854
+ },
+ {
+  "path": "signs/gimg/horns-anim.webp",
+  "bytes": 367938
+ },
+ {
+  "path": "signs/gimg/horns.webp",
+  "bytes": 157490
+ },
+ {
+  "path": "signs/gimg/moutza-anim.webp",
+  "bytes": 1032282
+ },
+ {
+  "path": "signs/gimg/moutza.webp",
+  "bytes": 154190
+ },
+ {
+  "path": "signs/gimg/nod-shake-anim.webp",
+  "bytes": 841130
+ },
+ {
+  "path": "signs/gimg/nod-shake.webp",
+  "bytes": 136330
+ },
+ {
+  "path": "signs/gimg/ojigi-anim.webp",
+  "bytes": 583626
+ },
+ {
+  "path": "signs/gimg/ojigi.webp",
+  "bytes": 117622
+ },
+ {
+  "path": "signs/gimg/ok-ring-anim.webp",
+  "bytes": 591360
+ },
+ {
+  "path": "signs/gimg/ok-ring.webp",
+  "bytes": 132528
+ },
+ {
+  "path": "signs/gimg/pinched-fingers-anim.webp",
+  "bytes": 510762
+ },
+ {
+  "path": "signs/gimg/pinched-fingers.webp",
+  "bytes": 119074
+ },
+ {
+  "path": "signs/gimg/thumbs-up-anim.webp",
+  "bytes": 540218
+ },
+ {
+  "path": "signs/gimg/thumbs-up.webp",
+  "bytes": 117084
+ },
+ {
+  "path": "signs/gimg/v-sign-anim.webp",
+  "bytes": 446358
+ },
+ {
+  "path": "signs/gimg/v-sign.webp",
+  "bytes": 119420
+ },
+ {
+  "path": "signs/gimg/wai-namaste-anim.webp",
+  "bytes": 701606
+ },
+ {
+  "path": "signs/gimg/wai-namaste.webp",
+  "bytes": 99548
+ }
+]
