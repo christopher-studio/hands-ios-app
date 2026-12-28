@@ -109,7 +109,7 @@ workflows:
         # APP_STORE_APP_ID is filled in once the ASC app record
         # exists (created in the App Store Connect web UI — the API
         # cannot create app records).
-    
+      scripts:
       - name: Verify web assets and shared scheme are in the checkout
         script: |
           test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it xcodebuild fails (MEDICINE build #4, 2026-12-27). Web assets must be uploaded to this repo."; exit 1; }
