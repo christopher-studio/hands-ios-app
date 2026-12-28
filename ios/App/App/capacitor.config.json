@@ -1,0 +1,28 @@
+{
+	"appId": "io.github.christopherstudio.hands",
+	"appName": "HANDS",
+	"webDir": "www",
+	"ios": {
+		"backgroundColor": "#0E0E12",
+		"contentInset": "never",
+		"preferredContentMode": "mobile",
+		"limitsNavigationsToAppBoundDomains": false
+	},
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchAutoHide": false
+		}
+	},
+	"packageClassList": [
+		"AppPlugin",
+		"FilesystemPlugin",
+		"CAPNetworkPlugin",
+		"PreferencesPlugin",
+		"SharePlugin",
+		"SplashScreenPlugin",
+		"StatusBarPlugin"
+	]
+}
