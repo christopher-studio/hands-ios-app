@@ -7,7 +7,20 @@
 #
 # Web assets are committed under ios/App/App/public (generated locally
 # by tools/assemble.cjs + `npx cap sync ios`), so no Capacitor sync
-# step is needed before the Xcode build — but `npm ci` IS required:
+# step is needed before the Xcode build.
+#
+# Build #1 (2026-12-27) failed at "Verify the .app bundle was
+# produced": the repo had NO shared scheme
+# (ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme existed
+# neither locally nor on GitHub — the HANDS project generation never
+# wrote one, unlike MEDICINE's), so `xcodebuild -scheme App` errored
+# out; the `| tee` pipe masked that failure (no pipefail), the build
+# step reported success, and only the verify step noticed the missing
+# App.app. Fixes: App.xcscheme added (copied from the MEDICINE repo —
+# same Capacitor template, same target BlueprintIdentifier
+# 504EC3031FED79650016851F, verified against this repo's pbxproj), a
+# guard step below fails fast if public/ or the scheme is missing,
+# and the build step now sets pipefail. `npm ci` IS required:
 # ios/App/Podfile require_relative's
 # node_modules/@capacitor/ios/scripts/pods_helpers and every Capacitor
 # pod is path-based into node_modules, which is gitignored and absent
@@ -26,6 +39,11 @@ workflows:
           include: true
           source: true
     scripts:
+      - name: Verify web assets and shared scheme are in the checkout
+        script: |
+          test -f ios/App/App/public/index.html || { echo "FATAL: ios/App/App/public is missing from the checkout. The Xcode project references it as a folder in Resources; without it xcodebuild fails (MEDICINE build #4, 2026-12-27). Web assets must be uploaded to this repo."; exit 1; }
+          test -f ios/App/App.xcodeproj/xcshareddata/xcschemes/App.xcscheme || { echo "FATAL: shared scheme App.xcscheme is missing from the checkout; xcodebuild -scheme App cannot run without it (HANDS build #1, 2026-12-27)."; exit 1; }
+          echo "public files in checkout: $(find ios/App/App/public -type f | wc -l)"
       - name: Install Node dependencies (Podfile reads node_modules)
         script: |
           npm ci
@@ -34,6 +52,7 @@ workflows:
           cd ios/App && pod install
       - name: Build unsigned (no code signing)
         script: |
+          set -o pipefail
           cd ios/App
           xcodebuild build \
             -workspace App.xcworkspace \
